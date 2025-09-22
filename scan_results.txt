@@ -1,0 +1,74 @@
+# Nmap 7.96 scan initiated Mon Sep 22 13:43:20 2025 as: nmap -sT -oN scan_results.txt 192.168.1.1/24
+Nmap scan report for 192.168.1.1
+Host is up (0.0040s latency).
+Not shown: 995 closed tcp ports (conn-refused)
+PORT    STATE    SERVICE
+22/tcp  filtered ssh
+23/tcp  filtered telnet
+53/tcp  open     domain
+80/tcp  open     http
+443/tcp open     https
+MAC Address: 14:33:75:75:6B:C0 (Zyxel Communications)
+
+Nmap scan report for 192.168.1.2 (192.168.1.2)
+Host is up (0.050s latency).
+All 1000 scanned ports on 192.168.1.2 (192.168.1.2) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 86:DE:E8:40:14:BE (Unknown)
+
+Nmap scan report for 192.168.1.3 (192.168.1.3)
+Host is up (0.017s latency).
+Not shown: 923 closed tcp ports (conn-refused), 75 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+62078/tcp open  iphone-sync
+MAC Address: 52:3D:A3:EC:67:8F (Unknown)
+
+Nmap scan report for 192.168.1.4 (192.168.1.4)
+Host is up (0.0060s latency).
+All 1000 scanned ports on 192.168.1.4 (192.168.1.4) are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+MAC Address: C6:2E:99:40:20:2A (Unknown)
+
+Nmap scan report for Shahnaz-s-A32 (192.168.1.5)
+Host is up (0.069s latency).
+All 1000 scanned ports on Shahnaz-s-A32 (192.168.1.5) are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+MAC Address: AA:2E:00:BF:D3:53 (Unknown)
+
+Nmap scan report for Zubeda-s-A13 (192.168.1.6)
+Host is up (0.040s latency).
+All 1000 scanned ports on Zubeda-s-A13 (192.168.1.6) are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+MAC Address: DA:94:17:EB:89:F6 (Unknown)
+
+Nmap scan report for 192.168.1.7 (192.168.1.7)
+Host is up (0.0069s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+62078/tcp open  iphone-sync
+MAC Address: 62:0B:A5:1D:F3:B9 (Unknown)
+
+Nmap scan report for TL-WR841N (192.168.1.9)
+Host is up (0.0019s latency).
+Not shown: 997 closed tcp ports (conn-refused)
+PORT   STATE    SERVICE
+22/tcp open     ssh
+53/tcp filtered domain
+80/tcp open     http
+MAC Address: E4:C3:2A:5C:F6:F0 (TP-Link Technologies)
+
+Nmap scan report for Aleem-Workstation2 (192.168.1.10)
+Host is up (0.0012s latency).
+Not shown: 993 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+554/tcp   open  rtsp
+2869/tcp  open  icslap
+5357/tcp  open  wsdapi
+10243/tcp open  unknown
+
+# Nmap done at Mon Sep 22 13:49:17 2025 -- 256 IP addresses (9 hosts up) scanned in 356.96 seconds
